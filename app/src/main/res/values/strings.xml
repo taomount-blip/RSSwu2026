@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RSSee</string>
+    <string name="tab_feeds">订阅源</string>
+    <string name="tab_articles">文章</string>
+    <string name="tab_settings">设置</string>
+    <string name="add_feed">添加订阅源</string>
+    <string name="delete_feed">删除订阅源</string>
+    <string name="refresh_all">一键刷新</string>
+    <string name="search_feeds">搜索订阅源…</string>
+    <string name="input_feed_url">输入 RSS 订阅链接</string>
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="save">保存</string>
+    <string name="settings">设置</string>
+    <string name="dark_mode">深色模式</string>
+    <string name="light_mode">浅色模式</string>
+    <string name="follow_system">跟随系统</string>
+    <string name="api_key_label">API Key</string>
+    <string name="model_name_label">模型名称</string>
+    <string name="translate">翻译全文</string>
+    <string name="translating">翻译中…</string>
+    <string name="network_error">网络连接异常，请检查网络后重试</string>
+    <string name="parse_error">RSS 解析失败，请确认链接是否正确</string>
+    <string name="api_key_missing">请先在设置中配置 API Key</string>
+    <string name="no_feeds">暂无订阅源，点击 + 添加</string>
+    <string name="no_articles">暂无文章</string>
+    <string name="mark_all_read">全部标为已读</string>
+    <string name="select_all">全选</string>
+    <string name="delete_selected">删除选中</string>
+    <string name="batch_mode">批量操作</string>
+    <string name="all">全部</string>
+    <string name="unread">未读</string>
+    <string name="favorites">收藏</string>
+    <string name="font_size">字体大小</string>
+    <string name="clear_cache">清除缓存</string>
+    <string name="import_opml">导入 OPML</string>
+    <string name="export_opml">导出 OPML</string>
+    <string name="about">关于</string>
+    <string name="version">版本</string>
+</resources>
